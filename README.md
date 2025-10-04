@@ -8,6 +8,8 @@
 5. Run `npm start`
 
 ## API Endpoints
+See the detailed examples in [`/examples/api-testing.md`](/examples/api-testing.md) for:
+
 - `POST /api/messaging/send` - Send/schedule messages
 - `GET /api/messaging/retrieve` - Retrieve messages
 - `PUT /api/messaging/edit` - Edit messages
