@@ -1,7 +1,7 @@
 require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
-// const messagingRoutes = require('./src/routes/messagingRoutes');
+const messagingRoutes = require("./src/routes/messagingRoutes");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -11,7 +11,7 @@ app.use(cors());
 app.use(express.json());
 
 // Routes
-// app.use("/api/messaging", messagingRoutes);
+app.use("/api/messaging", messagingRoutes);
 
 app.get("/", (req, res) => {
   res.json({
